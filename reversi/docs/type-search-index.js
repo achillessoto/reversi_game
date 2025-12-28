@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"<Unnamed>","l":"Reversi"},{"p":"board","l":"ReversiBoard"},{"p":"controller","l":"ReversiController"},{"p":"model","l":"ReversiModel"},{"p":"model","l":"ReversiMoveHandler"},{"p":"view","l":"ReversiView"}];updateSearchResults();
